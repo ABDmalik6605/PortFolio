@@ -10,7 +10,7 @@ export default function Hero() {
     setMounted(true)
   }, [])
 
-  const titles = ['Hands-on developer', 'Full Stack Developer', 'Android Developer', 'Problem Solver', 'Consistent learner', 'Adaptive & Innovative']
+  const titles = ['Full Stack Developer', 'Android Developer', 'AI Automation Engineer', 'MLOps Enthusiast', 'Problem Solver', 'Consistent Learner']
   const [currentTitle, setCurrentTitle] = useState(0)
   const [displayedText, setDisplayedText] = useState('')
   const [isDeleting, setIsDeleting] = useState(false)
@@ -84,9 +84,9 @@ export default function Hero() {
 
           {/* Description */}
           <p className="text-gray-200 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed animate-fade-in-up">
-            A motivated and results-driven Computer Science professional with a strong passion for IT and software 
-            development. Seeking opportunities to contribute to impactful projects and drive 
-            innovation in the tech industry
+            CS senior at FAST-NUCES (GPA 3.42) specializing in AI workflow automation, native Android 
+            development, and full stack engineering. Proven experience architecting RAG pipelines, building 
+            ML-integrated mobile apps in Kotlin, and developing scalable web solutions.
           </p>
 
           {/* CTA Buttons with enhanced animations */}

@@ -8,42 +8,52 @@ const education = [
     degree: 'Bachelor of Science in Computer Science',
     institution: 'FAST-NUCES',
     location: 'Lahore, Pakistan',
-    period: '2022 - Present',
-    description: 'Currently pursuing undergraduate degree with focus on software engineering, data structures, algorithms, and full stack development.',
+    period: '2022 - June 2026',
+    description: 'Senior-year undergraduate with a GPA of 3.42/4.0, specializing in software engineering, AI, data structures, and full stack development.',
     achievements: [
-      'Completed internships in Full Stack and Android Development',
-      'Active participant in coding competitions and hackathons',
-      'Member of SOFTEC',
+      '2x Dean\'s Honor List recipient',
+      'Completed professional roles in Full Stack, Android, and AI Automation',
+      'Active participant in SOFTEC and coding competitions',
     ],
   },
   {
-    degree: 'Higher Secondary Education (FSc/A-Levels)',
+    degree: 'F.SC Pre-Engineering',
     institution: 'Government College University',
     location: 'Lahore, Pakistan',
     period: '2020 - 2022',
-    description: 'Specialized in Pre-Engineering/Computer Science with strong foundation in Mathematics and Physics.',
+    description: 'Specialized in Pre-Engineering with a strong foundation in Mathematics and Physics.',
     achievements: [
-      'Strong academic performance',
+      'Scored 1028 / 1100',
       'Active participant of YRC (Young Ravians Club)',
+    ],
+  },
+  {
+    degree: 'Matric — Computer Science',
+    institution: 'Crescent Higher Secondary School',
+    location: 'Lahore, Pakistan',
+    period: '2018 - 2020',
+    description: 'Completed secondary education with a Computer Science specialization.',
+    achievements: [
+      'Scored 1056 / 1100',
     ],
   },
 ]
 
 const certifications = [
   {
-    title: 'Full Stack Development Internship',
-    issuer: 'Core Edge Solutions',
-    year: 'July 2025 - Present',
-  },
-  {
-    title: 'Android Development Internship',
-    issuer: 'Analyzinn Solutions',
-    year: 'July 2024 - November 2024',
-  },
-  {
-    title: '"Leran Kotlin" Course',
-    issuer: 'CodeAcademy',
+    title: 'AWS Academy Graduate — Cloud Foundations',
+    issuer: 'Amazon Web Services',
     year: '2024',
+  },
+  {
+    title: 'Learn Kotlin — Completion Certificate',
+    issuer: 'Codecademy',
+    year: '2024',
+  },
+  {
+    title: '2x Dean\'s Honor List',
+    issuer: 'FAST-NUCES',
+    year: '2023 & 2024',
   },
 ]
 

@@ -7,22 +7,22 @@ const highlights = [
   {
     icon: Code2,
     title: 'Full Stack Development',
-    description: 'Experienced in building end-to-end web applications with modern frameworks',
+    description: 'Building scalable web apps with Next.js, MERN stack, and Flask across real-world internships',
   },
   {
     icon: Rocket,
     title: 'Android Development',
-    description: 'Creating native mobile applications with intuitive user experiences',
-  },
-  {
-    icon: Users,
-    title: 'Team Collaboration',
-    description: 'Proven ability to work effectively in team environments during internships',
+    description: 'Native Android apps with Kotlin, Jetpack Compose, TensorFlow Lite, and Google ML Kit',
   },
   {
     icon: Zap,
-    title: 'Quick Learner',
-    description: 'Rapidly adapting to new technologies and industry best practices',
+    title: 'AI & Automation',
+    description: 'Architecting RAG pipelines and deploying intelligent agents using n8n and Pinecone',
+  },
+  {
+    icon: Users,
+    title: 'MLOps & Data Engineering',
+    description: 'End-to-end ML pipelines with MLflow, DVC, Docker Compose, and Apache Airflow',
   },
 ]
 
@@ -70,7 +70,7 @@ export default function About() {
                     </div>
                   </div>
                   <p className="text-2xl font-semibold gradient-text">
-                    Full Stack & Android Developer
+                    Full Stack · Android · AI Engineer
                   </p>
                 </div>
               </div>
@@ -80,28 +80,27 @@ export default function About() {
           {/* Content Side */}
           <div className="space-y-6">
             <h3 className="text-3xl font-bold text-gray-100">
-              Crafting Digital Experiences with Passion
+              Building Intelligent Systems with Purpose
             </h3>
             <p className="text-gray-400 text-lg leading-relaxed">
-              I'm an aspiring Developer and Computer Science undergraduate with a strong 
-              foundation in modern web and mobile technologies. My journey in software development 
-              is driven by curiosity and a commitment to excellence.
+              I'm a Computer Science senior at FAST-NUCES (GPA 3.42) with hands-on experience 
+              across full stack engineering, native Android development, and AI workflow automation. 
+              My work spans from on-device ML models to cloud-integrated RAG pipelines.
             </p>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Through my internship experiences in Full Stack and Android Development, I've gained 
-              hands-on expertise in building responsive, user-friendly applications that solve 
-              real-world problems. I specialize in transforming ideas into functional, innovative 
-              digital solutions.
+              Through professional roles at Core Edge Solutions, Analyzinn Solutions, and DeVinci Codes, 
+              I've delivered client-facing products using Kotlin, Next.js, Flask, and n8n — always 
+              focused on solving real problems with reliable, scalable solutions.
             </p>
 
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6 pt-6">
               <div className="card-gradient rounded-lg p-6 text-center">
-                <p className="text-4xl font-bold gradient-text mb-2">2</p>
-                <p className="text-gray-400">Internships</p>
+                <p className="text-4xl font-bold gradient-text mb-2">3</p>
+                <p className="text-gray-400">Professional Roles</p>
               </div>
               <div className="card-gradient rounded-lg p-6 text-center">
-                <p className="text-4xl font-bold gradient-text mb-2">15+</p>
+                <p className="text-4xl font-bold gradient-text mb-2">10+</p>
                 <p className="text-gray-400">Projects Built</p>
               </div>
             </div>

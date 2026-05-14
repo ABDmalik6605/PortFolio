@@ -1,69 +1,73 @@
 'use client'
 
 import { useInView } from 'react-intersection-observer'
-import { Code, Database, Layers, Server, Smartphone, Wrench } from 'lucide-react'
+import { Code, Database, Layers, Server, Smartphone, Cpu } from 'lucide-react'
 
 const skillCategories = [
   {
     icon: Code,
-    title: 'Frontend Development',
+    title: 'Web Development',
     skills: [
-      { name: 'React.js', level: 85 },
-      { name: 'HTML5 & CSS3', level: 90 },
-      { name: 'JavaScript (ES6+)', level: 85 },
-      { name: 'Tailwind CSS', level: 80 },
-      { name: 'Bootstrap', level: 85 },
-    ],
-  },
-  {
-    icon: Server,
-    title: 'Backend Development',
-    skills: [
-      { name: 'Node.js', level: 80 },
-      { name: 'Express.js', level: 75 },
-      { name: 'RESTful APIs', level: 80 },
-      { name: 'Python', level: 70 },
-      { name: 'Java', level: 75 },
+      { name: 'Next.js / React.js', level: 85 },
+      { name: 'Node.js / Express.js', level: 80 },
+      { name: 'Flask (Python)', level: 80 },
+      { name: 'Tailwind CSS', level: 85 },
+      { name: 'ASP.NET', level: 70 },
     ],
   },
   {
     icon: Smartphone,
-    title: 'Mobile Development',
+    title: 'Android Development',
     skills: [
-      { name: 'Android (Java/Kotlin)', level: 80 },
-      { name: 'XML', level: 85 },
-      { name: 'Firebase', level: 75 },
-      { name: 'Material Design', level: 80 },
+      { name: 'Kotlin', level: 85 },
+      { name: 'Jetpack Compose', level: 82 },
+      { name: 'TensorFlow Lite', level: 78 },
+      { name: 'Google ML Kit', level: 80 },
+      { name: 'Firebase', level: 78 },
     ],
   },
   {
-    icon: Database,
-    title: 'Database',
+    icon: Cpu,
+    title: 'AI & Automation',
     skills: [
-      { name: 'MongoDB', level: 80 },
-      { name: 'MySQL', level: 75 },
-      { name: 'Firebase', level: 80 },
-      { name: 'SQL', level: 75 },
+      { name: 'n8n (Workflow Automation)', level: 85 },
+      { name: 'RAG Pipelines', level: 80 },
+      { name: 'AI Agents', level: 78 },
+      { name: 'Pinecone (Vector DB)', level: 75 },
+      { name: 'Retell AI', level: 72 },
     ],
   },
   {
     icon: Layers,
-    title: 'Tools & Technologies',
+    title: 'MLOps & Data',
     skills: [
-      { name: 'Git & GitHub', level: 85 },
-      { name: 'VS Code', level: 90 },
-      { name: 'Android Studio', level: 85 },
-      { name: 'Postman', level: 80 },
+      { name: 'MLflow', level: 78 },
+      { name: 'DVC / DagsHub', level: 75 },
+      { name: 'Docker Compose', level: 75 },
+      { name: 'Apache Airflow', level: 70 },
+      { name: 'Pandas / NumPy', level: 80 },
     ],
   },
   {
-    icon: Wrench,
-    title: 'Core Skills',
+    icon: Database,
+    title: 'Databases',
     skills: [
-      { name: 'Problem Solving', level: 85 },
-      { name: 'Data Structures', level: 80 },
-      { name: 'Algorithms', level: 75 },
-      { name: 'Team Collaboration', level: 85 },
+      { name: 'MongoDB', level: 82 },
+      { name: 'MS SQL', level: 78 },
+      { name: 'Supabase', level: 74 },
+      { name: 'Firebase Realtime DB', level: 78 },
+      { name: 'Pinecone', level: 74 },
+    ],
+  },
+  {
+    icon: Server,
+    title: 'Languages & Tools',
+    skills: [
+      { name: 'Python', level: 85 },
+      { name: 'JavaScript / TypeScript', level: 83 },
+      { name: 'Java / C++', level: 75 },
+      { name: 'Git / GitHub', level: 88 },
+      { name: 'Linux / Postman / AWS', level: 75 },
     ],
   },
 ]
@@ -136,10 +140,9 @@ export default function Skills() {
             Always Learning, Always Growing
           </h3>
           <p className="text-gray-400 max-w-3xl mx-auto leading-relaxed">
-            As a Computer Science undergraduate, I'm committed to continuous learning and staying
-            up-to-date with the latest industry trends and best practices. Through my coursework and 
-            internship experiences, I'm constantly expanding my skill set in both web and mobile development.
-            Currently exploring advanced topics in system design, cloud technologies, and modern development practices.
+            As a CS senior at FAST-NUCES, I've built real skills across full stack engineering, native Android, 
+            AI automation, and MLOps — through both professional roles and independent projects. I'm AWS certified, 
+            a 2x Dean's Honor List recipient, and constantly exploring new tools at the intersection of AI and engineering.
           </p>
         </div>
       </div>
